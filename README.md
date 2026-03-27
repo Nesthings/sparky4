@@ -1,3 +1,5 @@
+<img width="814" height="488" alt="Captura desde 2026-03-26 08-45-32" src="https://github.com/user-attachments/assets/79f05bf5-4460-403a-a378-3204f175d998" />
+
 ## Descripción General
 
 Este proyecto nace de la observación y el análisis profundo de un conjunto de datos históricos compuesto por más de 11,900 sorteos del sorteo Chispazo de la Lotería Nacional.
